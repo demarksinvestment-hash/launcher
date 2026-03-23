@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>STYL Dashboard Final Sports Launcher</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="screen">
+    <section class="frame">
+      <header class="hero compact">
+        <div class="corner left"></div>
+        <div class="corner right"></div>
+        <p class="eyebrow">WELCOME TO</p>
+        <h1>STYL</h1>
+        <p class="subbrand">BLACK CAR SERVICE</p>
+        <p class="tagline">Ride in Style. Arrive in STYL.</p>
+      </header>
+
+      <nav class="top-tabs">
+        <button class="tab-btn active" id="homeBtn" type="button"><span class="tab-icon">🏠</span><span class="tab-text">STYL Home</span></button>
+        <button class="tab-btn" id="youtubeBtn" type="button"><span class="tab-icon">▶</span><span class="tab-text">YouTube Lounge</span></button>
+        <button class="tab-btn" id="newsBtn" type="button"><span class="tab-icon">📰</span><span class="tab-text">Watch News</span></button>
+        <button class="tab-btn" id="sportsBtn" type="button"><span class="tab-icon">🏈</span><span class="tab-text">Watch Sports</span></button>
+        <button class="tab-btn" id="musicBtn" type="button"><span class="tab-icon">🎧</span><span class="tab-text">STYL Music</span></button>
+        <button class="tab-btn" id="bookBtn" type="button"><span class="tab-icon">🚘</span><span class="tab-text">Book Next Ride</span></button>
+      </nav>
+
+      <section class="content">
+        <aside class="left-rail">
+          <div class="home-card">
+            <div class="home-title">STYL Smart Panel</div>
+            <div class="wifi-line">WiFi: <strong id="wifiName">STYL-Guest</strong></div>
+            <div class="wifi-line">Password: <strong id="wifiPassword">RideInSTYL</strong></div>
+            <div class="driver-line">Chauffeur: <strong id="chauffeurName">Ayo</strong></div>
+            <div class="vehicle-line">Vehicle: <strong id="vehicleName">Cadillac Escalade</strong></div>
+          </div>
+
+          <div class="qr-panel">
+            <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAlgAAAL4CAIAAAAoGB5lAAAOP0lEQVR4nO3ZfaxfZWHA8XNpe9sObZlzCGkzBCmC1YLK1tZCIVrwZdL4gkFrRCFDNoqyLRPYHOpkTpK60SzIRE2mgmXFl8Q32BjtHCAONEtxFllRiBNHFZBOOrSlL/vjLtcmvdThDFfz/Xz++p1znvM8zz3/fHPOHQYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADgZzUyWQt/fc2LJmtpAH4xPXvFuid+0f2e+CUB4BeHEAKQJoQApAkhAGlCCEDa1MnewE/Mf90Nk70FAJ44G69eNtlbGAZvhADECSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApAmhACkCSEAaUIIQJoQApA2dbI38BMbr1422VsAIMcbIQBpQghAmhACkCaEAKQJIQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAHUjk70BJtkx8+f++fmnTJs2ZceOXWdfsObe+7ac+drFb379koe3btv6yLa3/Ok19963ZWzkGactWv1nr5l33Lu+/8DDwzA8dMeq2zZ8+8UrLhu7unnDJQcdc+HY7+UnLzj3TUuHYXjBsYfd8tW7h2H4mytvevL+M37v9OO3b98xOjr1/R+58apP3za+hx9sXPXV2789MjIy60kz3r362i+s23j6qQv3HjzhyfF15x58wKc+eNbyM6/43v0/fKIeHgC//G79/NvmHHTAMAyveMnRV/31G1903DP//uMrZ86YNgzDi0846rqrVo6P/MQVv/PeC5effurCscPNGy5Zt/atSxcePn649+TjJ09aeuT6a86bPWvmMAyzZ81cf815L1xyxN7DFhw1Z9NN75xw8GPNMHbvjOnT1l9z3m899+k/xycDQMI9X373Mw556jAM06ZOWfKbh33uI7+7Z07e/57Tpk2dMgzDr8wcvfbKc4447MC/u/zMsUubN1xy4uJ5/3j1W8YP9558/OS1V56zcI9pFz3v0C987Jy9h42MjNzxxYsmHPxYM4zd+6FVK844bdHP+AiAtv0mewNMsne87/Pr1r71A5e87gXHHvalr9z9rCMOvn3jveNXV7597aM7dg7DsOz4I6+/8c5Nd3//kLlPGZ02ZezqF7981zAMJyya91NXOfIZT7v9ju+OH27YeO9Rhz9t72EnLp73tos/PeHgfcyw8o1Lf7xtx9+u/ZfH9YcDjJk62Rtgkl35qds+d8PXl5/0nFUXvfKz139tyn4T/9v4lJOeveCoOa96ydEHHzjr+IWHr7v538fOX7z6unf8wcv++bV3Pa5FR0aG3Xscjk6bcv2ac6ePTn3+gt8Yi+veg0cmOjl279lvOP7Ob21+XBsAGOeNMO2pT3nSoucduuW/HvnYJ2992RsuP2vFkrvuuX/Bs+aMXR0ZGfnw+14/DMOUKfvNO/TAhS9ftfTVl551/pqXvnD++Aw33vrNnbt2nbj4p7wUfuOb3ztm/tzxw2Pmz71j033jh9sf3XnyistOOHX1olNWHXv0IRMOfqwZdu7addwr/nL/mdPPWrHk//UsgCohTNu9e/fHL3vT3IMPGIbh1351/+/850NXXHXzu/7wt6ePTh2G4TUvf+7Yj8XPP/Rr3/jfz5Jf+srdy4575p6TXLz6uot+/6X7XujSD63/iwuXz37yjGEYZs+a+Z4Llv/VB9fvPezBLY/c8x8PTDj4sWbYuXP3D7f++M3nr/njc08+cqLPrQD75tNo2oMP/ffKP1m75rIzfrTt0Z07d519wdUbN913+NN//ZbP/tEDP9h6/wMPn/fOTw7DcMqy54x/sXzkR9vvf3Drnsm5+bZvbX905/TRKftY6Iab7pxz0Ox/WHPutm07RkenXv7RG//plk3jV8c+je7avXsYhpVvX/uv//adCQfvY4bvbt5y4Xs/89HVpy991aXbtu/4uT4kAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD+j/4H0FvU+ryKmMQAAAAASUVORK5CYII=" alt="Booking QR code" class="qr-image" />
+            <div class="qr-note">Premium QR</div>
+          </div>
+        </aside>
+
+        <section class="main-panel">
+          <div class="panel-header">
+            <div class="panel-title" id="panelTitle">STYL Smart Home</div>
+            <div class="panel-actions">
+              <button class="mini-btn" id="openExternalBtn" type="button">Open Full</button>
+            </div>
+          </div>
+
+          <div class="panel-body">
+            <section id="homeView" class="view active">
+              <div class="home-screen">
+                <div class="smart-top-row">
+                  <div class="smart-card">
+                    <div class="smart-label">Greeting</div>
+                    <div class="smart-greeting" id="greetingText">Welcome aboard</div>
+                    <div class="smart-sub" id="greetingSub">Enjoy your STYL experience.</div>
+                  </div>
+                  <div class="smart-card">
+                    <div class="smart-label">Local Time</div>
+                    <div class="smart-time" id="clockTime">12:00</div>
+                    <div class="smart-sub" id="clockDate">Monday, January 1</div>
+                  </div>
+                  <div class="smart-card">
+                    <div class="smart-label">Weather</div>
+                    <div class="smart-weather-main"><span id="weatherTemp">--</span> <span id="weatherIcon">☀️</span></div>
+                    <div class="smart-sub" id="weatherText">Loading weather...</div>
+                  </div>
+                </div>
+
+                <div class="smart-status-grid">
+                  <div class="status-card">
+                    <div class="status-label">WiFi</div>
+                    <div class="status-value" id="wifiCardName">STYL-Guest</div>
+                    <div class="status-sub" id="wifiCardPass">RideInSTYL</div>
+                  </div>
+                  <div class="status-card">
+                    <div class="status-label">Chauffeur</div>
+                    <div class="status-value" id="driverCard">Ayo</div>
+                    <div class="status-sub">Professional private service</div>
+                  </div>
+                  <div class="status-card">
+                    <div class="status-label">Vehicle</div>
+                    <div class="status-value" id="vehicleCard">Cadillac Escalade</div>
+                    <div class="status-sub">Luxury black car fleet</div>
+                  </div>
+                </div>
+
+                <div class="smart-message">
+                  <div class="smart-message-title">Welcome aboard STYL</div>
+                  <div class="smart-message-copy">Use the tabs above to watch YouTube, stream ABC News Live, launch CBS Sports, open your music, or book your next ride.</div>
+                </div>
+              </div>
+            </section>
+
+            <section id="youtubeView" class="view">
+              <div class="embed-wrap">
+                <iframe id="youtubeFrame"
+                  src="https://www.youtube.com/embed/jfKfPfyJRdk?autoplay=0&rel=0"
+                  title="YouTube player"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  allowfullscreen></iframe>
+              </div>
+            </section>
+
+            <section id="newsView" class="view">
+              <div class="embed-wrap">
+                <iframe id="newsFrame"
+                  src="https://www.youtube.com/embed/live_stream?channel=UCBi2mrWuNuyYy4gbM6fU18Q&autoplay=0"
+                  title="ABC News Live"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  allowfullscreen></iframe>
+              </div>
+            </section>
+
+            <section id="sportsView" class="view">
+              <div class="sports-launcher">
+                <div class="sports-card">
+                  <div class="sports-kicker">LIVE SPORTS</div>
+                  <div class="sports-title">CBS Sports</div>
+                  <div class="sports-copy">Tap below to launch the live sports stream in full screen for the best viewing experience.</div>
+                  <button class="sports-launch-btn" id="launchSportsBtn" type="button">Open CBS Sports</button>
+                </div>
+              </div>
+            </section>
+
+            <section id="musicView" class="view">
+              <div class="music-system">
+                <div class="music-mode-bar">
+                  <button class="music-mode-btn active" data-music-mode="executive" type="button">🎩 Executive</button>
+                  <button class="music-mode-btn" data-music-mode="vibe" type="button">🌍 Vibe</button>
+                  <button class="music-mode-btn" data-music-mode="party" type="button">🔥 Party</button>
+                </div>
+                <div class="music-panel">
+                  <div class="music-title" id="musicModeTitle">Executive Mode</div>
+                  <div class="music-copy" id="musicModeCopy">Smooth jazz, neo-soul, and refined lounge vibes for executive rides.</div>
+                  <div class="embed-wrap music-embed-wrap">
+                    <iframe id="musicFrame"
+                      src="https://www.youtube.com/embed/videoseries?list=PL8F6B0753B2CCA128"
+                      title="Music player"
+                      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                      allowfullscreen></iframe>
+                  </div>
+                  <div class="music-actions">
+                    <button class="music-open-btn" id="openMusicBtn" type="button">Open Playlist</button>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <section id="bookView" class="view">
+              <div class="embed-wrap">
+                <iframe id="bookFrame"
+                  src="https://stylblackcar.com/"
+                  title="Book Your Ride"
+                  allow="clipboard-write; web-share"
+                  allowfullscreen></iframe>
+              </div>
+            </section>
+          </div>
+        </section>
+      </section>
+    </section>
+  </main>
+
+  <div id="welcomeSplash" class="welcome-splash" aria-hidden="true">
+    <div class="splash-inner">
+      <div class="splash-kicker">WELCOME TO</div>
+      <div class="splash-brand">STYL</div>
+      <div class="splash-sub">BLACK CAR SERVICE</div>
+      <div class="splash-tag">Ride in Style. Arrive in STYL.</div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
